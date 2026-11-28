@@ -1,0 +1,40 @@
+[
+  {
+    "paper": "actdiff",
+    "edition_year": "2026",
+    "venue": "EMNLP 2026",
+    "suffix": " (Main Conference)",
+    "notification_month": "2026-08",
+    "notification_date": "2026-08-20",
+    "date_source": "https://2026.emnlp.org/calls/main_conference_papers/",
+    "date_basis": "Official conference notification schedule"
+  },
+  {
+    "paper": "racc",
+    "edition_year": "2026",
+    "venue": "Findings of ACL 2026",
+    "notification_month": "2026-04",
+    "notification_date": "2026-04-04",
+    "date_source": "https://2026.aclweb.org/",
+    "date_basis": "Official conference notification schedule"
+  },
+  {
+    "paper": "reflectconf",
+    "edition_year": "2026",
+    "venue": "ICASSP 2026",
+    "suffix": " (Oral)",
+    "notification_month": "2026-01",
+    "notification_date": "2026-01-16",
+    "date_source": "https://2026.ieeeicassp.org/call-for-papers/",
+    "date_basis": "Official conference notification schedule"
+  },
+  {
+    "paper": "llm-cas",
+    "edition_year": "2026",
+    "venue": "AAAI 2026",
+    "notification_month": "2025-11",
+    "notification_date": "2025-11-08",
+    "date_source": "https://aaai.org/conference/aaai/aaai-26/submission-instructions/",
+    "date_basis": "Official conference notification schedule"
+  }
+]

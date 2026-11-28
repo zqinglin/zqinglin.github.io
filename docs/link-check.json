@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://aclanthology.org/2026.emnlp-main.1668/",
+    "status": 200,
+    "final": "https://aclanthology.org/2026.emnlp-main.1668/"
+  },
+  {
+    "url": "https://aclanthology.org/2026.findings-acl.1138/",
+    "status": 200,
+    "final": "https://aclanthology.org/2026.findings-acl.1138/"
+  },
+  {
+    "url": "https://arxiv.org/abs/2510.10035v1",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2510.10035v1"
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.18605",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2512.18605"
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.18623",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2512.18623"
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.22536",
+    "status": 200,
+    "final": "https://arxiv.org/abs/2512.22536"
+  },
+  {
+    "url": "https://github.com/HCP-AI-Research-Lab/llm-CAS",
+    "status": 200,
+    "final": "https://github.com/HCP-AI-Research-Lab/llm-CAS"
+  },
+  {
+    "url": "https://github.com/jushengzhang/CE-Graph",
+    "status": 200,
+    "final": "https://github.com/jushengzhang/CE-Graph"
+  },
+  {
+    "url": "https://github.com/zqinglin/ReflectConf",
+    "status": 200,
+    "final": "https://github.com/zqinglin/ReflectConf"
+  },
+  {
+    "url": "https://github.com/zqinglin/actdiff-vlm",
+    "status": 200,
+    "final": "https://github.com/zqinglin/actdiff-vlm"
+  }
+]

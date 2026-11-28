@@ -1,0 +1,96 @@
+[
+  {
+    "id": "actdiff",
+    "short": "ActDiff",
+    "title": "The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models",
+    "authors": "Qinglin Zeng, Jusheng Zhang, Jiangqi Huang, Ningyuan Liu, Luozhang Xu, Wenhao Wang, Keze Wang",
+    "venue": "EMNLP 2026",
+    "category": "multimodal",
+    "topic": "Vision–language models",
+    "summary": "Diagnosing the gap between domain expertise and visual grounding.",
+    "detail": "ActDiff examines persistent domain priors introduced by narrow finetuning and studies interventions at inference and training time.",
+    "links": {
+      "Paper": "https://aclanthology.org/2026.emnlp-main.1668/",
+      "Code": "https://github.com/zqinglin/actdiff-vlm"
+    },
+    "image": "actdiff.png"
+  },
+  {
+    "id": "reflectconf",
+    "short": "Reflective Confidence",
+    "title": "Reflective Confidence: Correcting Reasoning Flaws via Online Self-Correction",
+    "authors": "Qinglin Zeng, Jing Yang, Keze Wang",
+    "venue": "ICASSP 2026 · Oral",
+    "category": "reasoning",
+    "topic": "Self-correction",
+    "image": "reflect.png",
+    "summary": "Turning low confidence into an opportunity to reflect and correct.",
+    "detail": "Rather than terminating a low-confidence reasoning trajectory, the framework triggers reflection and continues along a corrected path. Conference and Oral designation follow the author's public GitHub profile.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2512.18605",
+      "Code": "https://github.com/zqinglin/ReflectConf"
+    }
+  },
+  {
+    "id": "racc",
+    "short": "RACC",
+    "title": "RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding",
+    "authors": "Qinglin Zeng, Jusheng Zhang, Jing Yang, Ningyuan Liu, Keze Wang",
+    "venue": "ACL 2026 · Findings",
+    "category": "reasoning",
+    "topic": "Diffusion decoding",
+    "summary": "Using confidence history to make more consistent decoding decisions.",
+    "detail": "A training-free calibration framework tracks confidence trajectories and uses regret signals to demote unstable token candidates during masked discrete diffusion decoding.",
+    "links": {
+      "Paper": "https://aclanthology.org/2026.findings-acl.1138/"
+    },
+    "image": "racc.png"
+  },
+  {
+    "id": "coagent",
+    "short": "CoAgent",
+    "title": "CoAgent: Collaborative Planning and Consistency Agent for Coherent Video Generation",
+    "authors": "Qinglin Zeng, Kaitong Cai, Ruiqi Chen, Qinhan Lv, Keze Wang",
+    "venue": "arXiv 2025 · Preprint",
+    "category": "multimodal",
+    "topic": "Video generation",
+    "image": "coagent.png",
+    "summary": "Connecting collaborative planning with feedback for coherent videos.",
+    "detail": "CoAgent coordinates planning and consistency checking across video generation, using feedback to improve coherence across shots.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2512.22536"
+    }
+  },
+  {
+    "id": "llm-cas",
+    "short": "LLM-CAS",
+    "title": "LLM-CAS: Dynamic Neuron Perturbation for Real-Time Hallucination Correction",
+    "authors": "Jusheng Zhang, Ningyuan Liu, Yijia Fan, Zihao Huang, Qinglin Zeng, Kaitong Cai, Jian Wang, Keze Wang",
+    "venue": "AAAI 2026",
+    "category": "reasoning",
+    "topic": "Hallucination correction",
+    "summary": "Correcting hallucinations through temporary, context-aware neuron interventions.",
+    "detail": "The framework learns a policy for dynamic neuron perturbations during inference, aiming to correct outputs while preserving the model's general capabilities.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2512.18623",
+      "Code": "https://github.com/HCP-AI-Research-Lab/llm-CAS"
+    },
+    "image": "llm-cas.png"
+  },
+  {
+    "id": "ce-graph",
+    "short": "CE-Graph",
+    "title": "Failure-Driven Workflow Refinement",
+    "authors": "Jusheng Zhang, Kaitong Cai, Qinglin Zeng, Ningyuan Liu, Stephen Fan, Ziliang Chen, Keze Wang",
+    "venue": "arXiv 2025 · Preprint version",
+    "category": "agents",
+    "topic": "Workflow refinement",
+    "summary": "Learning from recurring failures to improve agent workflows.",
+    "detail": "This entry refers to the original arXiv record and its author list. The ICML proceedings and later versions have differing author metadata; they are not combined here. CE-Graph identifies failure patterns and applies targeted, verified workflow edits.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2510.10035v1",
+      "Code": "https://github.com/jushengzhang/CE-Graph"
+    },
+    "image": "ce-graph.png"
+  }
+]

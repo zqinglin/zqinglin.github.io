@@ -1,0 +1,13 @@
+# Validation — 2026-11-27
+- Static generator: 5 pages built successfully.
+- JavaScript syntax: node --check site.js passed.
+- All root-relative page links and assets exist; all page titles identify Qinglin Zeng.
+- 15 browser layout checks: 5 pages at 1440, 390 and 320 CSS px; no overflow, main images decoded.
+- Research filters: 3 reasoning papers, selection persists after reload.
+- Native details expand; figure dialog opens and Escape closes it; no JavaScript page errors.
+- Wide layout: 2264px viewport, 1466.66px content width, no overflow.
+- Removed callout, direction cards and marketing footer: DOM absence asserted.
+- Desktop/mobile screenshots inspected. Scientific figures extracted from original PDFs and arXiv HTML.
+- All 10 paper/code links returned 200; results stored in link-check.json.
+- No analytics, upstream biography, upstream blog, or old personal media in served pages.
+- Local server: http://127.0.0.1:8000. No remote deployment.
