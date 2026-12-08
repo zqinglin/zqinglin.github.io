@@ -7,7 +7,7 @@
     "venue": "AAAI 2027",
     "category": "agents",
     "topic": "Multi-agent LLMs",
-    "summary": "Lossless transmission does not guarantee usable information.",
+    "summary": "Lossless communication does not imply meaningful collaboration.",
     "detail": "LCU uses causal ablation, decodability and attention probes to test whether latent communication is useful.",
     "links": {
       "Code": "https://github.com/zqinglin/latent-audit"
