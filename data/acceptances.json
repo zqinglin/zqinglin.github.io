@@ -1,5 +1,13 @@
 [
   {
+    "paper": "lossless-but-meaningless",
+    "edition_year": "2027",
+    "venue": "AAAI 2027",
+    "notification_month": "2026-12",
+    "date_basis": "User reported acceptance on 2026-12-01; actual notification date not supplied",
+    "date_label": "Update month"
+  },
+  {
     "paper": "actdiff",
     "edition_year": "2026",
     "venue": "EMNLP 2026",

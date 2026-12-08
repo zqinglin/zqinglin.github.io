@@ -1,5 +1,22 @@
 [
   {
+    "id": "lossless-but-meaningless",
+    "short": "Lossless but Meaningless",
+    "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+    "authors": "Qinglin Zeng, Jusheng Zhang, Jiangqi Huang, Luozhang Xu, Ningyuan Liu, Jin Jiang, Wenhao Wang, Keze Wang",
+    "venue": "AAAI 2027",
+    "category": "agents",
+    "topic": "Multi-agent LLMs",
+    "summary": "Lossless transmission does not guarantee usable information.",
+    "detail": "LCU uses causal ablation, decodability and attention probes to test whether latent communication is useful.",
+    "links": {
+      "Code": "https://github.com/zqinglin/latent-audit"
+    },
+    "image": "lossless-overview.png",
+    "motion": "lossless-motion.svg",
+    "paper_pending": true
+  },
+  {
     "id": "actdiff",
     "short": "ActDiff",
     "title": "The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models",

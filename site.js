@@ -23,3 +23,16 @@ document.querySelectorAll('[data-image]').forEach(button => button.addEventListe
 }));
 dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
+
+// Autoplay visible figure thumbnails without adding controls to publication rows.
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.motion-wrap[data-motion]').forEach(wrap=>{
+ let visible=false;
+ function render(){
+  const img=wrap.querySelector('img');
+  const src=visible && !reducedMotion.matches ? wrap.dataset.motion : wrap.dataset.still;
+  if(img.getAttribute('src')!==src) img.src=src;
+ }
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;render()},{threshold:0.15}).observe(wrap);
+ reducedMotion.addEventListener('change',render);
+});
