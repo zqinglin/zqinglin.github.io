@@ -17,6 +17,23 @@
     "paper_pending": true
   },
   {
+    "id": "va-opd",
+    "short": "VA-OPD",
+    "title": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
+    "authors": "Ningyuan Liu, Jusheng Zhang, Qinglin Zeng, Jin Jiang, Wenhao Wang, Keze Wang",
+    "venue": "AAAI 2027",
+    "category": "multimodal",
+    "topic": "Multimodal learning",
+    "summary": "Improving visual understanding without additional inference cost.",
+    "detail": "VA-OPD contrasts informative and vision-corrupted teacher views to strengthen image-dependent learning signals.",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.08163",
+      "Code": "https://github.com/Basicname/VA-OPD"
+    },
+    "image": "va-opd-overview.png",
+    "motion": "va-opd-motion.svg"
+  },
+  {
     "id": "actdiff",
     "short": "ActDiff",
     "title": "The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models",

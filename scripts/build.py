@@ -17,12 +17,18 @@ def paper_label(paper, field):
     url = paper['links'].get('Paper')
     return f'<a href="{e(url)}">{label}</a>' if url else label
 
+def acceptance_text(item, paper, detailed=False):
+    if item.get('accepted_count') == 4:
+        return f'<strong>{paper_label(paper, "short")}</strong> and three other papers accepted to <strong>{e(item["venue"])}</strong>.'
+    field = 'title' if detailed else 'short'
+    return f'{paper_label(paper, field)} accepted to <strong>{e(item["venue"])}</strong>{e(item.get("suffix", ""))}.'
+
 def news():
     by_id = {paper['id']: paper for paper in PAPERS}
     rows = []
     for item in ACCEPTANCES:
         paper = by_id[item['paper']]
-        rows.append(f'<li><span class="news-year">{e(item["notification_month"].replace("-", "/"))}</span><span>{paper_label(paper, "short")} accepted to <strong>{e(item["venue"])}</strong>{e(item.get("suffix", ""))}.</span></li>')
+        rows.append(f'<li><span class="news-year">{e(item["notification_month"].replace("-", "/"))}</span><span>{acceptance_text(item, paper)}</span></li>')
     return '<section class="news" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">News</h2></div><ul class="news-list" aria-label="Paper acceptances by notification month">' + ''.join(rows) + '</ul></section>'
 
 def updates():
@@ -30,7 +36,7 @@ def updates():
     rows = []
     for item in ACCEPTANCES:
         paper = by_id[item['paper']]
-        rows.append(f'<li><span class="update-year" title="{e(item.get("date_label", "Official conference notification month"))}">{e(item["notification_month"].replace("-", "/"))}</span><div>{paper_label(paper, "title")} accepted to <strong>{e(item["venue"])}</strong>{e(item.get("suffix", ""))}.</div></li>')
+        rows.append(f'<li><span class="update-year" title="{e(item.get("date_label", "Official conference notification month"))}">{e(item["notification_month"].replace("-", "/"))}</span><div>{acceptance_text(item, paper, detailed=True)}</div></li>')
     return '<section class="about-updates" aria-labelledby="updates-heading"><h2 id="updates-heading">Updates</h2><ul class="updates-list" aria-label="Paper acceptances by notification month">' + ''.join(rows) + '</ul></section>'
 
 def cards(papers):
@@ -43,6 +49,8 @@ def cards(papers):
         links = ' '.join(f'<a href="{e(url)}">{label} ↗</a>' for label,url in p['links'].items())
         if p.get('paper_pending') and not p['links'].get('Paper'):
             links = '<span class="paper-pending" role="link" aria-disabled="true" tabindex="0" title="arXiv link coming soon">Paper ↗</span> ' + links
+        if p.get('code_pending') and not p['links'].get('Code'):
+            links += ' <span class="paper-pending" role="link" aria-disabled="true" tabindex="0" title="Code link pending">Code ↗</span>'
         detail_html = f'<details><summary>Details</summary><p>{e(p["detail"])}</p></details>' if p.get('detail') else ''
         summary_html = f'<p class="takeaway">{e(p["summary"])}</p>' if p.get('summary') else ''
         authors = e(p['authors']).replace('Qinglin Zeng','<strong>Qinglin Zeng</strong>')

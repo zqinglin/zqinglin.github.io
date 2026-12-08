@@ -59,3 +59,5 @@ Joint team now uses public English brand names DexRobot (https://www.dex-robot.c
 2026-11-28: Replaced monochrome Scholar icon with the official 48px favicon from https://scholar.google.com/favicon.ico (lossless PNG conversion). Original blue branding preserved. Email icon replaced with custom outline SVG.
 
 2026-11-28: User requested a layered green Scholar mark. Added code-native SVG adaptation using SYSU green with lighter facets, preserving the diamond and circular silhouette.
+
+2026-12-08: Added VA-OPD using https://arxiv.org/abs/2612.08163 author list and Figure 1 from page 3. AAAI 2027 acceptance and four-paper total follow user-provided decision screenshots. No code URL invented. Local preview only.

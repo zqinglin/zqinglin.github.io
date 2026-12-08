@@ -5,7 +5,8 @@
     "venue": "AAAI 2027",
     "notification_month": "2026-12",
     "date_basis": "User reported acceptance on 2026-12-01; actual notification date not supplied",
-    "date_label": "Update month"
+    "date_label": "Update month",
+    "accepted_count": 4
   },
   {
     "paper": "actdiff",
