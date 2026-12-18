@@ -1,5 +1,22 @@
 [
   {
+    "id": "personalization-overreach",
+    "short": "LLMs Get Lost in Personal Intelligence",
+    "title": "LLMs Get Lost in Personal Intelligence: Personalization Overreach in Memory-Augmented Models",
+    "authors": "Qinglin Zeng, Jusheng Zhang, Jiangqi Huang, Luozhang Xu, Ningyuan Liu, Jin Jiang, Ming-Hsuan Yang, Wenhao Wang, Keze Wang",
+    "venue": "ICLR 2027",
+    "category": "reasoning",
+    "topic": "Personalization & Memory",
+    "summary": "Learning when to use personal memory.",
+    "links": {
+      "Paper": "https://openreview.net/forum?id=fNWmDATSTU",
+      "Code": "https://github.com/zqinglin/personalization-overreach"
+    },
+    "image": "personalization-figure.png",
+    "detail": "We identify personalization overreach in memory-augmented models and reduce it through selective memory training.",
+    "motion": "personalization-motion.svg"
+  },
+  {
     "id": "lossless-but-meaningless",
     "short": "Lossless but Meaningless",
     "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",

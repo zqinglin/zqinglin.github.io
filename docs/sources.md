@@ -61,3 +61,10 @@ Joint team now uses public English brand names DexRobot (https://www.dex-robot.c
 2026-11-28: User requested a layered green Scholar mark. Added code-native SVG adaptation using SYSU green with lighter facets, preserving the diamond and circular silhouette.
 
 2026-12-08: Added VA-OPD using https://arxiv.org/abs/2612.08163 author list and Figure 1 from page 3. AAAI 2027 acceptance and four-paper total follow user-provided decision screenshots. No code URL invented. Local preview only.
+
+2026-12-09: HCP full name and original logo from https://sysu-hcp.net/ ; image https://sysu-hcp.net/userfiles/images/2021/01/23/439c0cc6f2878326.png . White symbol displayed via CSS crop on green background, original asset unchanged.
+
+## Personalization Overreach (local draft, 2026-12-17)
+Title and ICLR 2027 acceptance supplied by Qinglin Zeng. Overview reproduced from author-provided local figure Desktop/iclr/Personalization_Overreach_Illustrated_v4_latest-new.pdf. Author order and public links not yet supplied; omitted pending confirmation.
+
+Author order supplied from OpenReview by Qinglin Zeng. Paper: https://openreview.net/forum?id=fNWmDATSTU . Preview extracted from Figure 1 of the supplied 43-page PDF; summary checked against its abstract. Acceptance status follows the author report; supplied PDF still carries the submission header.

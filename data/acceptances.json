@@ -1,5 +1,13 @@
 [
   {
+    "paper": "personalization-overreach",
+    "edition_year": "2027",
+    "venue": "ICLR 2027",
+    "notification_month": "2026-12",
+    "date_basis": "Acceptance reported by author on 2026-12-17; update month, not official notification date",
+    "date_label": "Update month"
+  },
+  {
     "paper": "lossless-but-meaningless",
     "edition_year": "2027",
     "venue": "AAAI 2027",
