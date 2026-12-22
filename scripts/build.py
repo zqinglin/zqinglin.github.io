@@ -76,25 +76,26 @@ home += background_sections
 about += background_sections
 
 photos = [
+    ("bamboo", "Bamboo at dusk", "Bamboo and branches framing pink clouds at dusk", (1080, 1440)),
+    ("lake", "Across the lake", "Trees framing a still lake with distant towers reflected in the water", (1440, 1080)),
     ("danube", "The Chain Bridge across the Danube in Budapest"),
     ("bronze", "Outstretched hands in bronze", "Bronze figures reaching toward a soldier at the student memorial in University Square, Budapest"),
-    ("fishing", "Fishing at sunset", "Two silhouettes and a fishing rod by the river beneath orange clouds"),
     ("sunset", "A riverboat passing under the last light of day"),
-    ("harbour", "Blue hour over the harbour", "Barcelona harbour at blue hour with cable car towers above the water"),
     ("waterfront", "A mosque reflected in the water at night", "An illuminated mosque and its reflection along the Istanbul waterfront at night"),
     ("slow", "A reminder to slow down under the trees", "The word SLOW painted on a tree-lined path at Changi Beach Park, Singapore"),
 ]
 
-def photo(name, caption, alt=None):
+def photo(name, caption, alt=None, size=(1706, 1280)):
     url = f"/assets/life/{name}.jpg"
     return (f'<button type="button" data-image="{url}" data-caption="{e(caption)}" aria-haspopup="dialog">'
-            f'<img src="{url}" width="1706" height="1280" '
+            f'<img src="{url}" width="{size[0]}" height="{size[1]}" '
             f'alt="{e(alt or caption)}" loading="lazy"></button>')
 
 life = ('<section class="page-intro"><p class="eyebrow">LIFE</p>'
         '<h1>The world beyond my screen.</h1></section>'
-        '<div class="gallery">'
-        + ''.join(photo(*item) for item in photos) + '</div>')
+        '<div class="gallery"><div class="gallery-opening">'
+        + ''.join(photo(*item) for item in photos[:3]) + '</div>'
+        + ''.join(photo(*item) for item in photos[3:]) + '</div>')
 
 for path,title,body,active in [('index.html','Home',home,'Home'),('research/index.html','Research',research,'Research'),('life/index.html','Life',life,'Life'),('about/index.html','About',about,'About'),('credits/index.html','Credits',credits,'')]:
     dest=ROOT/path; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_text(page(title,body,active),encoding='utf-8')

@@ -153,13 +153,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--b
 .education-entry img.hcp-symbol{object-fit:contain;border-radius:50%}
 
 /* Life */
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2vw,1.5rem)}
+.gallery{--gap:clamp(.75rem,2vw,1.5rem);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.gallery-opening{grid-column:1/-1;display:grid;gap:var(--gap)}
+@media(min-width:701px){
+  /* Match one 3:4 portrait to two stacked 4:3 landscapes, including the gutter. */
+  .gallery-opening{grid-template-columns:calc((900% - 3 * var(--gap)) / 17) 1fr}
+  .gallery-opening button:first-child{grid-row:span 2}
+}
 .gallery button{padding:0;border:0;background:transparent;cursor:zoom-in;align-self:start}
 .gallery img{display:block;width:100%;height:auto;border-radius:.25rem}
 .photo-preview{max-width:96vw;max-height:96dvh;background:#fffefa;padding:1rem}
 .photo-preview img{max-height:75dvh;max-width:88vw}
 .photo-preview p{text-align:center}
-@media(min-width:701px){.gallery button:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - clamp(.75rem,2vw,1.5rem))/2)}}
 @media(max-width:700px){.gallery{grid-template-columns:1fr}}
 @media(max-width:480px){
   .header-inner{flex-direction:column;justify-content:center;gap:.25rem;height:5.25rem}
