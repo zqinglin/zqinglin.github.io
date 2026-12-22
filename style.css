@@ -151,3 +151,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:var(--b
 @media(max-width:640px){.hcp-logo-mark{width:2.75rem;height:2.75rem}.education-entry .hcp-logo-mark img{width:13.5025rem;height:2.75rem}}
 
 .education-entry img.hcp-symbol{object-fit:contain;border-radius:50%}
+
+/* Life */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,2vw,1.5rem)}
+.gallery button{padding:0;border:0;background:transparent;cursor:zoom-in;align-self:start}
+.gallery img{display:block;width:100%;height:auto;border-radius:.25rem}
+.photo-preview{max-width:96vw;max-height:96dvh;background:#fffefa;padding:1rem}
+.photo-preview img{max-height:75dvh;max-width:88vw}
+.photo-preview p{text-align:center}
+@media(min-width:701px){.gallery button:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - clamp(.75rem,2vw,1.5rem))/2)}}
+@media(max-width:700px){.gallery{grid-template-columns:1fr}}
+@media(max-width:480px){
+  .header-inner{flex-direction:column;justify-content:center;gap:.25rem;height:5.25rem}
+  nav{width:100%;justify-content:space-between;gap:.5rem}
+}

@@ -5,6 +5,7 @@ BASE = "https://zqinglin.github.io"
 PAGES = {
     "Home": ("/", "Qinglin Zeng | Sun Yat-sen University | HCP Lab", "Qinglin Zeng is an undergraduate student at Sun Yat-sen University and a researcher at HCP Lab. Research in reliable reasoning, multimodal intelligence and AI agents."),
     "Research": ("/research/", "Research & Publications | Qinglin Zeng", "Research and publications by Qinglin Zeng on reliable reasoning, large language models, multimodal intelligence and collaborative AI agents."),
+    "Life": ("/life/", "Life | Qinglin Zeng", "The world beyond my screen. Travel photographs by Qinglin Zeng."),
     "About": ("/about/", "About Qinglin Zeng | Sun Yat-sen University", "About Qinglin Zeng: undergraduate at Sun Yat-sen University, HCP Lab, advised by Prof. Keze Wang. Research interests, publications, awards and contact information."),
     "Credits": ("/credits/", "Credits & Sources | Qinglin Zeng", "Design acknowledgments, content sources and attribution for Qinglin Zeng's academic homepage.")
 }

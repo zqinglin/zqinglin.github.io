@@ -18,9 +18,22 @@ document.querySelectorAll('[data-image]').forEach(button => button.addEventListe
   const img = button.querySelector('img');
   dialog.querySelector('img').src = button.dataset.image;
   dialog.querySelector('img').alt = img.alt;
-  dialog.querySelector('p').textContent = `${img.alt}. Figure from the linked paper; credit to its authors.`;
-  dialog.showModal();
+  const isPhoto = button.closest('.gallery');
+  dialog.classList.toggle('photo-preview', Boolean(isPhoto));
+  dialog.setAttribute('aria-label', img.alt);
+  dialog.querySelector('p').textContent = isPhoto ? button.dataset.caption : `${img.alt}. Figure from the linked paper; credit to its authors.`;
+  if (!dialog.open) dialog.showModal();
 }));
+const photos = [...document.querySelectorAll('.gallery button')];
+if (photos.length) {
+  dialog.addEventListener('keydown', event => {
+    if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    const index = photos.findIndex(item => item.dataset.image === dialog.querySelector('img').getAttribute('src'));
+    const step = event.key === 'ArrowRight' ? 1 : -1;
+    photos[(index + step + photos.length) % photos.length].click();
+  });
+}
 dialog.querySelector('.close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
 
